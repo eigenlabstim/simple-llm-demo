@@ -1,0 +1,8 @@
+# NiceGUI web framework
+nicegui>=1.4.0
+
+# Reads the .env file in this folder
+python-dotenv>=1.0.0
+
+# Async LLM client
+aiohttp>=3.9.0
