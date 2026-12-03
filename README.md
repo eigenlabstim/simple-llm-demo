@@ -34,9 +34,13 @@ instead of scrolling sideways. Below 700px the two columns stack.
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
-python app.py          # opens http://127.0.0.1:3010
+.venv\Scripts\activate            # Activate venv (windows)
+pip install -r requirements.txt   # Install requirements
+python app.py                     # opens http://127.0.0.1:3010
 ```
+
+On cmd.exe use `.venv\Scripts\activate`, and on bash or zsh use `source .venv/bin/activate`. The
+checks in `test_*.py` need the same environment, so run them with the venv active as well.
 
 `app.py` launches the tabbed version with all 3 demos available via tabs.  Single page versions are launchable with `app_chat.py`, `app_tool.py`, `app_agent.py`.  Each single page version launches on a separate port so they can run simultaneously.
 
