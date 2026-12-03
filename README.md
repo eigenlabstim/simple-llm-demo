@@ -38,6 +38,8 @@ python -m venv .venv
 python app.py          # opens http://127.0.0.1:3010
 ```
 
+`app.py` launches the tabbed version with all 3 demos available via tabs.  Single page versions are launchable with `app_chat.py`, `app_tool.py`, `app_agent.py`.  Each single page version launches on a separate port so they can run simultaneously.
+
 ## Configuration
 
 Everything comes from the `.env` file in this folder: copy `.env.example`, fill in your own
